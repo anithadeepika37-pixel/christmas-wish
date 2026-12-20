@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071b18" />
+  <title>WishPop | Christmas Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+  <div class="light-string" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="WishPop home"><span class="brand-mark">✦</span> WishPop</a>
+      <div class="top-tag"><span class="live-dot"></span> A Christmas surprise</div>
+    </header>
+
+    <section class="creator-card" id="creatorCard">
+      <div class="eyebrow">A LITTLE CHRISTMAS MAGIC</div>
+      <h1>Make someone's<br><em>Christmas sparkle.</em></h1>
+      <p class="intro-copy">Create a personal surprise link. Send it to someone special and let the Christmas countdown do the rest.</p>
+      <form id="createForm" class="create-form">
+        <label for="recipientInput">Who is this surprise for?</label>
+        <div class="input-row">
+          <input id="recipientInput" type="text" maxlength="40" placeholder="Enter their name" autocomplete="off" required />
+          <button class="primary-button" type="submit">Create surprise <span>↗</span></button>
+        </div>
+        <p class="form-hint">Their name will appear in the Christmas greeting.</p>
+      </form>
+      <div class="feature-pills"><span>❄ Snowfall</span><span>🎁 Gift reveal</span><span>🎆 Fireworks</span></div>
+    </section>
+
+    <section class="surprise-card hidden" id="surpriseCard">
+      <div class="eyebrow" id="eyebrow">THE MAGIC BEGINS IN</div>
+      <h1 class="recipient-heading">For <em id="recipientName">you</em></h1>
+      <p class="intro-copy" id="countdownMessage">Your Christmas surprise is getting ready...</p>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="time-box"><strong id="days">00</strong><span>Days</span></div>
+        <div class="time-box"><strong id="hours">00</strong><span>Hours</span></div>
+        <div class="time-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div class="time-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <div class="gift-stage" id="giftStage">
+        <div class="gift-glow"></div>
+        <div class="gift" id="gift" aria-label="Christmas present">
+          <div class="gift-lid"><span class="bow bow-left"></span><span class="bow bow-right"></span></div>
+          <div class="gift-box"><span class="gift-ribbon"></span></div>
+        </div>
+        <p class="gift-caption" id="giftCaption">A little gift is waiting for you...</p>
+      </div>
+      <section class="reveal hidden" id="reveal" aria-live="polite">
+        <div class="reveal-kicker">✦ A WISH JUST FOR YOU ✦</div>
+        <div class="big-tree" aria-hidden="true">🎄</div>
+        <h2>Merry Christmas,<br><em id="wishName">Friend</em>!</h2>
+        <p class="wish-message">May your days be filled with warmth, your heart with happiness, and your year with beautiful moments. Keep smiling and keep shining!</p>
+        <div class="firework-note">Wishing you love, laughter &amp; a little Christmas magic. ❤️</div>
+        <button class="secondary-button" id="replayButton" type="button">Celebrate again ✨</button>
+      </section>
+      <div class="share-row">
+        <button class="text-button" id="copyLinkButton" type="button">🔗 Copy this surprise link</button>
+        <span id="copyStatus" role="status"></span>
+      </div>
+    </section>
+
+    <footer>Made with <span>♥</span> and a little Christmas magic · WishPop 2026</footer>
+  </main>
+  <button class="sound-button" id="soundButton" type="button" aria-label="Toggle Christmas music" title="Toggle music">♫ <span>Sound off</span></button>
+  <audio id="music" loop preload="none">
+    <source src="https://cdn.pixabay.com/download/audio/2022/12/19/audio_6b8e3a4c2f.mp3?filename=we-wish-you-a-merry-christmas-126685.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
